@@ -149,8 +149,9 @@ export default function App() {
 
     const connectWs = () => {
       if (disposed) return;
+      const configuredWsUrl = import.meta.env.VITE_WS_URL as string | undefined;
       const wsProto = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-      const wsUrl = `${wsProto}//${window.location.host}/ws/telemetry`;
+      const wsUrl = configuredWsUrl || `${wsProto}//${window.location.host}/ws/telemetry`;
       ws = new WebSocket(wsUrl);
 
       ws.onopen = () => setWsConnected(true);
