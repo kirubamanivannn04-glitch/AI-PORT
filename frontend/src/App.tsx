@@ -367,7 +367,7 @@ export default function App() {
                 {activePort.lat.toFixed(4)}° N, {activePort.lon.toFixed(4)}° E
               </div>
               <img
-                src="/ocean-aerial-port.jpg"
+                src="./ocean-aerial-port.jpg"
                 alt={activePort.name}
                 style={{
                   width: '100%',
@@ -760,7 +760,7 @@ export default function App() {
                 {selectedVessel && (
                   <div style={{ display: 'grid', gridTemplateColumns: '84px 1fr', gap: 12, alignItems: 'center' }}>
                     <img
-                      src="/ocean-hero.jpg"
+                      src="./ocean-hero.jpg"
                       alt={selectedVessel.name}
                       style={{
                         width: 84,

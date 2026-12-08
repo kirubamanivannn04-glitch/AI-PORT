@@ -170,7 +170,7 @@ export const AuthPage: React.FC<AuthPageProps> = ({ onSuccess }) => {
       style={{
         minHeight: '100vh',
         position: 'relative',
-        backgroundImage: `linear-gradient(105deg, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.05) 38%, rgba(0, 0, 0, 0) 65%), url('/ocean-landing.jpg')`,
+        backgroundImage: `linear-gradient(105deg, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.05) 38%, rgba(0, 0, 0, 0) 65%), url('./ocean-landing.jpg')`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         display: 'flex',
