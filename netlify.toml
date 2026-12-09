@@ -1,0 +1,10 @@
+[build]
+  # The deployable site is the Vite + React app in frontend/ (the Python backend is a separate service).
+  base = "frontend"
+  # Install from the lockfile first so tsc/vite are available even when dependencies were not pre-installed.
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Matches the Node version used by the existing GitHub Pages workflow.
+  NODE_VERSION = "20"
